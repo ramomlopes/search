@@ -115,7 +115,7 @@ body {
 }
 
 /* Ajustes específicos para telas de celular */
-@media (max-width: 600px) {
+@media (max-width: 800px) {
   .page {
     padding: 0;
     background-color: #ffffff;
@@ -138,7 +138,7 @@ body {
     flex-direction: column;
     gap: 12px;
   }
-
+  
   .search-input,
   .search-btn {
     width: 100%;
