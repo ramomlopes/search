@@ -1,60 +1,69 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
-
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
+html,
 body {
-  font-family: "Roboto Mono", monospace;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   background-color: #f4f6f9;
   color: #1e293b;
+  -webkit-text-size-adjust: 100%;
 }
 
 .page {
-  height: 100vh;
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
   display: flex;
-  align-items: top;
+  flex-direction: column;
   justify-content: center;
-  padding: 24px;
+  align-items: center;
+  padding: 16px;
 }
 
 .card {
-  margin-top: 7rem;
   width: 100%;
-  max-width: 700px;
-  max-height: 300px;
+  max-width: 520px;
   background-color: #ffffff;
   border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  padding: 32px;
+  border-radius: 14px;
+  padding: 28px 24px;
   box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06);
 }
 
 .title {
-  font-size: 1.75rem;
+  font-size: clamp(1.5rem, 5vw, 1.85rem);
   font-weight: 700;
-  letter-spacing: -0.02em;
+  line-height: 1.2;
   margin-bottom: 20px;
   color: #0f172a;
 }
 
 .search-form {
   display: flex;
-  gap: 10px;
+  width: 100%;
+  gap: 12px;
 }
 
+/* 16px no font-size evita o zoom automático do iOS ao focar no input */
 .search-input {
   flex: 1;
   min-width: 0;
-  height: 44px;
-  padding: 0 14px;
-  font-size: 0.95rem;
+  width: 100%;
+  height: 50px;
+  padding: 0 16px;
+  font-size: 16px;
   color: #0f172a;
   background-color: #ffffff;
   border: 1px solid #cbd5e1;
-  border-radius: 8px;
+  border-radius: 10px;
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
@@ -69,15 +78,16 @@ body {
 }
 
 .search-btn {
-  height: 44px;
-  padding: 0 20px;
-  font-size: 0.95rem;
+  height: 50px;
+  padding: 0 22px;
+  font-size: 16px;
   font-weight: 600;
   color: #ffffff;
   background-color: #2563eb;
   border: none;
-  border-radius: 8px;
+  border-radius: 10px;
   cursor: pointer;
+  white-space: nowrap;
   transition: background-color 0.2s, transform 0.05s;
 }
 
@@ -91,9 +101,11 @@ body {
 
 .status-message {
   margin-top: 20px;
-  padding: 12px 14px;
-  border-radius: 8px;
-  font-size: 1.5rem;
+  padding: 14px 16px;
+  border-radius: 10px;
+  font-size: 1rem;
+  line-height: 1.4;
+  word-break: break-word;
 }
 
 .status-error {
@@ -102,17 +114,34 @@ body {
   border: 1px solid #fecaca;
 }
 
-/* Responsividade para telas pequenas */
-@media (max-width: 480px) {
+/* Ajustes específicos para telas de celular */
+@media (max-width: 600px) {
+  .page {
+    padding: 0;
+    background-color: #ffffff;
+    justify-content: flex-start;
+  }
+
   .card {
-    padding: 24px 18px;
+    max-width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
   }
 
   .search-form {
     flex-direction: column;
+    gap: 12px;
   }
 
+  .search-input,
   .search-btn {
     width: 100%;
+    height: 52px;
   }
 }
