@@ -15,11 +15,19 @@ const renderMessage = (message, isError = false) => {
   p.textContent = message;
   p.className = isError ? 'status-message status-error' : 'status-message';
 
+  if(p.className.includes('status-error')) {
+    p.style.color = 'red';
+  }
+
   resultDiv.appendChild(p);
 };
 
+renderMessage('');
+resultDiv.style.display = 'none';
+
 const searchVehicle = (event) => {
   if (event) event.preventDefault();
+  resultDiv.style.display = 'block';
 
   if (!Array.isArray(data)) {
     renderMessage('Base de dados de veículos inválida.', true);
@@ -29,7 +37,7 @@ const searchVehicle = (event) => {
   const searchTerm = normalizePlate(searchInput.value);
 
   if (!searchTerm) {
-    renderMessage('Digite uma placa para pesquisar.', true);
+    renderMessage('DIGITE UMA PLACA PARA PESQUISAR.', true);
     searchInput.focus();
     return;
   }
@@ -39,9 +47,9 @@ const searchVehicle = (event) => {
   );
 
   if (vehicle) {
-    renderMessage(`Veículo: ${vehicle.cod} - ${vehicle.nome}`, false);
+    renderMessage(`VEÍCULO: ${vehicle.cod} - ${vehicle.nome}`, false);
   } else {
-    renderMessage('Veículo não encontrado.', true);
+    renderMessage('VEÍCULO NÃO ENCONTRADO.', true);
   }
 };
 

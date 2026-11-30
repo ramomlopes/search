@@ -103,19 +103,21 @@ body {
   transform: scale(0.99);
 }
 
+form {
+  margin-bottom: 20px;
+}
+
 .status-message {
-  margin-top: 20px;
-  padding: 14px 16px;
   border-radius: 10px;
-  font-size: 1rem;
+  font-size: 1.2rem;
   line-height: 1.4;
   word-break: break-word;
+  padding: 20px 30px 20px 20px;
 }
 
 .status-error {
   background-color: #fef2f2;
-  color: #991b1b;
-  border: 1px solid #fecaca;
+  color: goldenrod;
 }
 
 /* Ajustes específicos para telas de celular */
