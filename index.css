@@ -107,17 +107,34 @@ form {
   margin-bottom: 20px;
 }
 
+.plate {
+  padding-left: 8px;
+  color: #626466;
+}
+
 .status-message {
   border-radius: 10px;
   font-size: 1.2rem;
   line-height: 1.4;
   word-break: break-word;
   padding: 20px 30px 20px 20px;
+  animation: deslizarAparecer 0.4s ease-out forwards;
 }
 
 .status-error {
   background-color: #fef2f2;
-  color: goldenrod;
+  color: black;
+}
+
+@keyframes deslizarAparecer {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 /* Ajustes específicos para telas de celular */

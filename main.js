@@ -4,6 +4,7 @@ const searchForm = document.getElementsByClassName('search-form')[0];
 const searchButton = document.getElementsByClassName('search-btn')[0];
 const searchInput = document.getElementsByClassName('search-input')[0];
 const resultDiv = document.getElementsByClassName('status-message')[0];
+const plateSpan = document.getElementsByClassName('plate')[0];
 
 const normalizePlate = (value = '') =>
   value.toString().toUpperCase().replace(/[^A-Z0-9]/g, '');
@@ -24,6 +25,7 @@ const renderMessage = (message, isError = false) => {
 
 renderMessage('');
 resultDiv.style.display = 'none';
+plateSpan.textContent = ``;
 
 const searchVehicle = (event) => {
   if (event) event.preventDefault();
@@ -37,6 +39,7 @@ const searchVehicle = (event) => {
   const searchTerm = normalizePlate(searchInput.value);
 
   if (!searchTerm) {
+    plateSpan.textContent = ``;
     renderMessage('DIGITE UMA PLACA PARA PESQUISAR.', true);
     searchInput.focus();
     return;
@@ -47,9 +50,11 @@ const searchVehicle = (event) => {
   );
 
   if (vehicle) {
-    renderMessage(`VEÍCULO: ${vehicle.cod} - ${vehicle.nome}`, false);
+    renderMessage(`SECRETARIA: ${vehicle.cod} - ${vehicle.nome}`, false);
+    plateSpan.textContent = `Placa: ${vehicle.placa}`;
   } else {
     renderMessage('VEÍCULO NÃO ENCONTRADO.', true);
+    plateSpan.textContent = ``;
   }
 };
 
