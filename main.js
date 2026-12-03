@@ -41,8 +41,8 @@ const searchVehicle = (event) => {
   const searchTerm = normalizePlate(searchInput.value);
 
   if (!searchTerm) {
-    plateSpan.style.display = 'block';
-    modelSpan.style.display = 'block';
+    plateSpan.style.display = 'none';
+    modelSpan.style.display = 'none';
     renderMessage('DIGITE UMA PLACA PARA PESQUISAR.', true);
     searchInput.focus();
     return;
