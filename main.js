@@ -7,6 +7,8 @@ const resultDiv = document.getElementsByClassName('status-message')[0];
 const plateSpan = document.getElementsByClassName('plate')[0];
 const modelSpan = document.getElementsByClassName('model')[0];
 
+const btnCopiar = document.querySelector('#btn-copiar');
+
 const normalizePlate = (value = '') =>
   value.toString().toUpperCase().replace(/[^A-Z0-9]/g, '');
 
@@ -28,6 +30,7 @@ renderMessage('');
 resultDiv.style.display = 'none';
 plateSpan.style.display = 'none';
 modelSpan.style.display = 'none';
+btnCopiar.style.display = 'none';
 
 const searchVehicle = (event) => {
   if (event) event.preventDefault();
@@ -43,6 +46,7 @@ const searchVehicle = (event) => {
   if (!searchTerm) {
     plateSpan.style.display = 'none';
     modelSpan.style.display = 'none';
+    btnCopiar.style.display = 'none';
     renderMessage('DIGITE UMA PLACA PARA PESQUISAR.', true);
     searchInput.focus();
     return;
@@ -58,10 +62,12 @@ const searchVehicle = (event) => {
     modelSpan.textContent = `Modelo: ${vehicle.modelo}`;
     plateSpan.style.display = 'block';
     modelSpan.style.display = 'block';
+    btnCopiar.style.display = 'block';
   } else {
     renderMessage('VEÍCULO NÃO ENCONTRADO.', true);
     plateSpan.style.display = 'none';
     modelSpan.style.display = 'none';
+    btnCopiar.style.display = 'none';
   }
 };
 
@@ -70,3 +76,12 @@ if (searchForm) {
 } else if (searchButton) {
   searchButton.addEventListener('click', searchVehicle);
 }
+
+btnCopiar.addEventListener('click', async () => {
+  try {
+    const message = resultDiv.textContent;
+    await navigator.clipboard.writeText(message.slice(12));
+  } catch (err) {
+    console.error('Erro ao copiar o texto: ', err);
+  }
+});
