@@ -30,7 +30,7 @@ renderMessage('');
 resultDiv.style.display = 'none';
 plateSpan.style.display = 'none';
 modelSpan.style.display = 'none';
-btnCopiar.style.display = 'none';
+btnCopiar.classList.toggle('escondido', true);
 
 const searchVehicle = (event) => {
   if (event) event.preventDefault();
@@ -46,7 +46,7 @@ const searchVehicle = (event) => {
   if (!searchTerm) {
     plateSpan.style.display = 'none';
     modelSpan.style.display = 'none';
-    btnCopiar.style.display = 'none';
+    btnCopiar.classList.toggle('escondido', true);
     renderMessage('DIGITE UMA PLACA PARA PESQUISAR.', true);
     searchInput.focus();
     return;
@@ -62,12 +62,12 @@ const searchVehicle = (event) => {
     modelSpan.textContent = `Modelo: ${vehicle.modelo}`;
     plateSpan.style.display = 'block';
     modelSpan.style.display = 'block';
-    btnCopiar.style.display = 'block';
+    btnCopiar.classList.toggle('escondido', false);
   } else {
     renderMessage('VEÍCULO NÃO ENCONTRADO.', true);
     plateSpan.style.display = 'none';
     modelSpan.style.display = 'none';
-    btnCopiar.style.display = 'none';
+    btnCopiar.classList.toggle('escondido', true);
   }
 };
 

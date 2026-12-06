@@ -142,7 +142,6 @@ form {
 }
 
 #btn-copiar {
-  display: block;
   background-color: transparent;
   padding-top: 8px;
   padding-bottom: 8px;
@@ -162,6 +161,10 @@ form {
   }
 }
 
+.escondido {
+  display: none;
+}
+
 @keyframes deslizarAparecer {
   from {
     opacity: 0;
@@ -175,6 +178,11 @@ form {
 
 /* Ajustes específicos para telas de celular */
 @media (max-width: 800px) {
+
+    #btn-copiar {
+      display: none;
+    }
+
   .page {
     padding: 0;
     background-color: #ffffff;
