@@ -64,7 +64,7 @@ const data = [
   { "placa": "PUE9556", "modelo": "MOTO/HONDA", "cod": 770, "nome": "POLICIA MILITAR" },
   { "placa": "QMV4100", "modelo": "MOTO/HONDA 300", "cod": 770, "nome": "POLICIA MILITAR" },
   { "placa": "QXW5D43", "modelo": "TAIBLAZER CHEV", "cod": 770, "nome": "POLICIA MILITAR" },
-  { "placa": "QXW5D43", "modelo": "CAMINHONETE CHEV", "cod": 770, "nome": "POLICIA MILITAR" },
+  { "placa": "QXW0H94", "modelo": "CAMINHONETE CHEV", "cod": 770, "nome": "POLICIA MILITAR" },
   { "placa": "RNT2H73", "modelo": "FIAT STRADA", "cod": 770, "nome": "POLICIA MILITAR" },
   { "placa": "TEF6B21", "modelo": "HONDA XRE 300", "cod": 770, "nome": "POLICIA MILITAR" },
   { "placa": "TEF1D25", "modelo": "DUSTER RENAULT", "cod": 770, "nome": "POLICIA MILITAR" },
