@@ -12,7 +12,7 @@ const data = [
   { "placa": "MAQ0348", "modelo": "MOTO SERRA STILH 180", "cod": 760, "nome": "AGRICULTURA" },
   { "placa": "MAQ0349", "modelo": "MOTOSSERRA STIHL 361", "cod": 760, "nome": "AGRICULTURA" },
   { "placa": "MAQ0350", "modelo": "MOTOPODA STIHL HT 131", "cod": 760, "nome": "AGRICULTURA" },
-  { "placa": "SHD2G78", "modelo": "FIAT /STRADA FREDON", "cod": 760, "nome": "AGRICULTURA" },
+  //{ "placa": "SHD2G78", "modelo": "FIAT /STRADA FREDON", "cod": 760, "nome": "AGRICULTURA" },
   { "placa": "RBW7198", "modelo": "CAMINHONETE CHEV S 10 ILS", "cod": 760, "nome": "AGRICULTURA" },
   { "placa": "MAQ0370", "modelo": "MOTOSSERRA STIHL", "cod": 760, "nome": "AGRICULTURA" },
   { "placa": "MAQ0381", "modelo": "ROCADEIRA/TRATOR", "cod": 760, "nome": "AGRICULTURA" },
@@ -39,6 +39,7 @@ const data = [
   // SEC. SAÚDE - VIGILÂNCIA EPIDEMIOLÓGICA 766
   { "placa": "OPR3607", "modelo": "MOTO/HONDA/CG 150", "cod": 766, "nome": "SEC. SAÚDE - VIGILÂNCIA EPIDEMIOLÓGICA" },
   { "placa": "MAQ0181", "modelo": "BOMBA COSTAL DENGUE", "cod": 766, "nome": "SEC. SAÚDE - VIGILÂNCIA EPIDEMIOLÓGICA" },
+  { "placa": "SHS9H13", "modelo": "RENAULT OROCH", "cod": 766, "nome": "SEC. SAÚDE - VIGILÂNCIA EPIDEMIOLÓGICA" },
 
   // SEC. SAÚDE - ADMINISTRATIVO 768
   { "placa": "UWE1E18", "modelo": "CITROEN", "cod": 768, "nome": "SEC. SAÚDE - ADMINISTRATIVO" },
@@ -81,13 +82,13 @@ const data = [
   { "placa": "SHY1E27", "modelo": "RENAULT/MASTER (AMBULANCIA", "cod": 772, "nome": "SEC. SAÚDE - TFD" },
   { "placa": "SIB8I87", "modelo": "RENAUT/MASTER ( AMBULANCIA)", "cod": 772, "nome": "SEC. SAÚDE - TFD" },
   { "placa": "SIW7C63", "modelo": "RENAUT/MASTER (AMBULANCIA)", "cod": 772, "nome": "SEC. SAÚDE - TFD" },
-  { "placa": "QNR9867", "modelo": "VW/VOYAGE (CAMARA)", "cod": 772, "nome": "SEC. SAÚDE - TFD" },
+  { "placa": "QNR9B67", "modelo": "VW/VOYAGE (CAMARA)", "cod": 772, "nome": "SEC. SAÚDE - TFD" },
   { "placa": "UAH1I33", "modelo": "VW/NEO BUS", "cod": 772, "nome": "SEC. SAÚDE - TFD" },
 
   // SEC. SAÚDE VIGILÂNCIA 773
   { "placa": "PYV1757", "modelo": "FIAT MOBI", "cod": 773, "nome": "SEC. SAÚDE VIGILÂNCIA" },
   { "placa": "RVK1H41", "modelo": "STRADA FREDOM", "cod": 773, "nome": "SEC. SAÚDE VIGILÂNCIA" },
-  { "placa": "SHS9H13", "modelo": "RENAUT OROCH", "cod": 773, "nome": "SEC. SAÚDE VIGILÂNCIA" },
+  //{ "placa": "SHS9H13", "modelo": "RENAUT OROCH", "cod": 773, "nome": "SEC. SAÚDE VIGILÂNCIA" },
 
   // SEC. SAÚDE - CAPS 774
   { "placa": "RTV8A90", "modelo": "FIAT/TORO S10", "cod": 774, "nome": "SEC. SAÚDE - CAPS" },
@@ -104,6 +105,7 @@ const data = [
   { "placa": "RUV7B37", "modelo": "RENAUT/KWID GAS", "cod": 776, "nome": "SEC. SAUDE PSFS" },
   { "placa": "TXC0H02", "modelo": "SPIN/CHEV (NOVA)", "cod": 776, "nome": "SEC. SAUDE PSFS" },
   { "placa": "RUK8E83", "modelo": "RENAUT KWID", "cod": 776, "nome": "SEC. SAUDE PSFS" },
+  { "placa": "SHD2G78", "modelo": "FIAT/STRADA FREDON", "cod": 776, "nome": "SEC. SAUDE PSFS" },
 
   // SEC SAUDE- EMULT - 777
   { "placa": "QOT0718", "modelo": "CHEVROLET SPIN 1.8", "cod": 777, "nome": "SEC. SAUDE - EMULT" },
